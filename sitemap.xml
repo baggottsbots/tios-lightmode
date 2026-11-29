@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/catering/</loc>
+    <lastmod>2026-11-29T17:50:18.196Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/bluffton/</loc>
     <lastmod>2026-11-29T17:50:04.302Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -48,11 +53,6 @@
   <url>
     <loc>https://tioshhi.com/menu/lunch-specials/</loc>
     <lastmod>2026-11-29T17:46:23.816Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/catering/</loc>
-    <lastmod>2026-11-29T17:46:20.968Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
