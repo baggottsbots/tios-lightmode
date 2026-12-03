@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/bluffton/</loc>
+    <lastmod>2026-12-03T04:29:01.141Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/blog/honduran-christmas-tamales-hilton-head-bluffton/</loc>
     <lastmod>2026-12-03T04:28:50.107Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -88,11 +93,6 @@
   <url>
     <loc>https://tioshhi.com/catering/</loc>
     <lastmod>2026-12-03T04:26:24.262Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/bluffton/</loc>
-    <lastmod>2026-12-03T04:26:23.857Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
