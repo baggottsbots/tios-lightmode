@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/careers/</loc>
+    <lastmod>2026-12-03T04:49:14.984Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/bluffton/</loc>
     <lastmod>2026-12-03T04:48:58.690Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -73,11 +78,6 @@
   <url>
     <loc>https://tioshhi.com/contact/</loc>
     <lastmod>2026-12-03T04:45:43.219Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/careers/</loc>
-    <lastmod>2026-12-03T04:45:42.807Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
