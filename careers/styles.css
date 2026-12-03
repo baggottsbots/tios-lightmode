@@ -3,3 +3,5 @@
 @media(max-width:623px){.form-box{margin-left:-28px;width:calc(100% + 56px)}}
 @media(min-width:624px) and (max-width:719px){.form-box{margin-left:-44px;width:calc(100% + 88px)}}
 @media(min-width:720px){.form-box{margin-left:-60px;width:calc(100% + 120px);max-width:1020px}}
+
+.pick-tam{display:block;margin:0 0 12px;padding:14px 16px;border-radius:16px;background:#F6E9DF;color:#A64B2A;text-decoration:none;font-weight:600;font-size:1rem;text-align:center}.pick-tam b{text-decoration:underline;text-underline-offset:3px}.pick-tam[hidden]{display:none}
