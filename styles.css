@@ -746,6 +746,19 @@
 @media(max-width:699px){.tm-in{gap:12px;padding:12px 0}.tm-title{font-size:.98rem}.tm-meta{flex-direction:column;align-items:flex-start}.tm-price{font-size:.8rem}.tm-days{font-size:.7rem}.tm-cta{padding:10px 12px;font-size:.66rem}.tm-cta span{display:none}.tm-banner ~ .hero{padding-top:0}.tm-banner ~ .hero::after{top:0}}
 @media(max-width:389px){.tm-in{gap:10px}.tm-title{font-size:.9rem}.tm-cta{padding:10px}}
 @media(min-width:700px){.tm-banner ~ .hero .hero-in{padding-top:40px}}
+/* Gift cards feature */
+.giftcards{background:var(--paper)}
+.gc-grid{display:grid;gap:36px;align-items:center}
+.gc-art{display:block;background:transparent;border:0;border-radius:0;padding:0;box-shadow:none;transition:transform .3s ease}
+.gc-art:hover{transform:translateY(-4px)}
+.gc-art img{width:100%;height:auto;display:block;mix-blend-mode:multiply}
+.gc-copy h2{font-size:clamp(2.1rem,5vw,3.5rem);color:var(--ink)}
+.gc-copy h2 em{font-style:italic;color:var(--chili)}
+.gc-copy p{font-size:1.1rem;color:var(--muted);margin-top:22px}
+.gc-amounts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 30px;padding:0}
+.gc-amounts li{font-family:var(--display);font-size:1.15rem;color:var(--ink);background:#FFFDF9;border:1px solid var(--line);border-radius:8px;padding:10px 18px}
+@media(min-width:900px){.gc-grid{grid-template-columns:1.1fr .9fr;gap:72px}}
+@media (min-width:1080px) and (max-width:1439px){.nav>li>a,.nav>li>button{padding:12px 6px;font-size:.86rem}}
 
 .site-footer .credits{margin:10px 0 0;font-size:.74rem;color:var(--muted);opacity:.75}.site-footer .credits a{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.2);text-underline-offset:2px}.site-footer .credits a:hover{color:#A64B2A;opacity:1}
 
