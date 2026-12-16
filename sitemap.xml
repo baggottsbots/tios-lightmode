@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/menu/girls-night-out/</loc>
+    <lastmod>2026-12-16T18:57:31.322Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/menu/cocktails-tequilas/</loc>
     <lastmod>2026-12-16T18:57:21.943Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -108,11 +113,6 @@
   <url>
     <loc>https://tioshhi.com/music-bingo/</loc>
     <lastmod>2026-12-16T18:50:42.015Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/menu/girls-night-out/</loc>
-    <lastmod>2026-12-16T18:49:19.061Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
