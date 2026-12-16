@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/blog/</loc>
+    <lastmod>2026-12-16T18:52:36.183Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/</loc>
     <lastmod>2026-12-16T18:52:18.618Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -93,11 +98,6 @@
   <url>
     <loc>https://tioshhi.com/blog/best-tacos-hilton-head-island/</loc>
     <lastmod>2026-12-16T18:48:46.987Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/blog/</loc>
-    <lastmod>2026-12-16T18:48:39.356Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
