@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://tioshhi.com/shop/</loc>
-    <lastmod>2026-12-16T18:58:55.817Z</lastmod>
+    <loc>https://tioshhi.com/contact/</loc>
+    <lastmod>2026-12-16T19:00:43.238Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://tioshhi.com/our-story/</loc>
-    <lastmod>2026-12-16T18:58:46.349Z</lastmod>
+    <lastmod>2026-12-16T19:00:32.985Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tioshhi.com/hilton-head/</loc>
+    <lastmod>2026-12-16T19:00:29.814Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tioshhi.com/shop/</loc>
+    <lastmod>2026-12-16T18:58:55.817Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -56,18 +66,8 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tioshhi.com/hilton-head/</loc>
-    <lastmod>2026-12-16T18:56:30.056Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://tioshhi.com/events/</loc>
     <lastmod>2026-12-16T18:56:13.147Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/contact/</loc>
-    <lastmod>2026-12-16T18:56:02.544Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
