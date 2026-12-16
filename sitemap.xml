@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/community-table/</loc>
+    <lastmod>2026-12-16T18:34:26.078Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/music-bingo/</loc>
     <lastmod>2026-12-10T18:34:47.142Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -51,23 +56,18 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tioshhi.com/blog/honduran-christmas-tamales-hilton-head-bluffton/</loc>
+    <loc>https://tioshhi.com/bluffton/</loc>
     <lastmod>2026-12-03T17:04:50.214Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tioshhi.com/bluffton/</loc>
+    <loc>https://tioshhi.com/blog/honduran-christmas-tamales-hilton-head-bluffton/</loc>
     <lastmod>2026-12-03T17:04:50.214Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://tioshhi.com/catering/</loc>
     <lastmod>2026-12-03T17:04:49.667Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/community-table/</loc>
-    <lastmod>2026-12-03T17:04:49.664Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
