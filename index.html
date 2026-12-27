@@ -567,7 +567,6 @@
         <li>
           <button type="button" aria-expanded="false" aria-haspopup="true">Menu</button>
           <div class="drop">
-            <a href="/holiday-tamales/">Holiday Tamales <small>Order by Dec 22</small></a>
             <a href="/menu/">Full Menu <small>Tacos, fajitas, entrees and more</small></a>
             <a href="/menu/cocktails-tequilas/">Cocktails &amp; Tequilas <small>Margaritas, beer and wine</small></a>
             <a href="/menu/happy-hour/">Happy Hour <small>Daily 4 PM to 6 PM</small></a>
@@ -623,7 +622,6 @@
     <summary>Locations</summary>
     <div class="sub"><a href="/hilton-head/">Hilton Head Island (Shelter Cove)</a><a href="/bluffton/">Bluffton (Buckwalter Place)</a></div>
   </details>
-  <a href="/holiday-tamales/">Holiday Tamales</a>
   <a href="/catering/">Catering</a>
   <a href="/events/">Events</a>
   <a href="/our-story/">Our Story</a>
@@ -639,17 +637,6 @@
 
 <main id="main">
 
-<!-- ============ HOLIDAY TAMALES BANNER ============ -->
-<aside class="tm-banner" id="tmBanner" data-section="holiday-tamales-banner" aria-label="Holiday tamales">
-  <a class="tm-in" href="/holiday-tamales/">
-    <span class="tm-copy">
-      <span class="tm-title">Honduran Holiday Tamales are here</span>
-      <span class="tm-meta"><span class="tm-price">Half dozen <b>$42</b>&ensp;&ensp;Dozen <b>$80</b></span><span class="tm-days" id="tmDays">Order by Dec 22</span></span>
-    </span>
-    <span class="tm-cta">Order <span>Tamales</span> &rarr;</span>
-  </a>
-</aside>
-<script>(function(){var END=Date.parse("2026-12-22T22:00:00Z"),b=document.getElementById("tmBanner"),d=document.getElementById("tmDays");if(!b)return;var ms=END-Date.now();if(ms<=0){b.style.display="none";var h=b.nextElementSibling;if(h)h.style.marginTop="";b.remove();return}var days=Math.floor(ms/864e5);d.textContent=days>=2?days+" days left to order":days===1?"1 day left to order":"Last day to order, until 5 PM";})();</script>
 <!-- ============ HERO ============ -->
 <section class="hero" data-section="hero">
   <video id="heroVideo" autoplay="" muted="" loop="" playsinline="" webkit-playsinline="" preload="auto" aria-hidden="true" tabindex="-1">
@@ -1054,9 +1041,6 @@
     <a class="pick" id="pickBLF" href="https://order.toasttab.com/online/tios-bluffton" target="_blank" rel="noopener">
       <div><strong>Bluffton</strong><span>Buckwalter Place</span></div><i aria-hidden="true">→</i>
     </a>
-    <a class="pick-tam" id="pickTam" href="/holiday-tamales/" hidden>Click <b>HERE</b> for Holiday Tamales 🫔</a>
-    
-    <script>(function(){var t=document.getElementById('pickTam');if(!t)return;var hh=document.getElementById('pickHHI');if(hh)hh.parentNode.insertBefore(t,hh);var END=Date.parse("2026-12-22T22:00:00Z"),sec=document.getElementById('order-tamales');if(sec){t.href='#order-tamales';t.addEventListener('click',function(){var p=document.getElementById('picker');if(p&&p.close)p.close()})}document.querySelectorAll('[data-pick]').forEach(function(b){b.addEventListener('click',function(){t.hidden=!(b.getAttribute('data-pick')==='order'&&Date.now()<END)})})})();</script>
   </div>
 </dialog>
 
