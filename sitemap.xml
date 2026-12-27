@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/menu/kids/</loc>
+    <lastmod>2026-12-27T14:48:47.414Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/menu/happy-hour/</loc>
     <lastmod>2026-12-27T14:48:38.645Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -118,11 +123,6 @@
   <url>
     <loc>https://tioshhi.com/shop/</loc>
     <lastmod>2026-12-27T14:44:46.851Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/menu/kids/</loc>
-    <lastmod>2026-12-27T14:40:52.315Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
