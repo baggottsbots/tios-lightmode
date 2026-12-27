@@ -761,5 +761,3 @@
 @media (min-width:1080px) and (max-width:1439px){.nav>li>a,.nav>li>button{padding:12px 6px;font-size:.86rem}}
 
 .site-footer .credits{margin:10px 0 0;font-size:.74rem;color:var(--muted);opacity:.75}.site-footer .credits a{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.2);text-underline-offset:2px}.site-footer .credits a:hover{color:#A64B2A;opacity:1}
-
-.pick-tam{display:block;margin:0 0 12px;padding:14px 16px;border-radius:16px;background:#F6E9DF;color:#A64B2A;text-decoration:none;font-weight:600;font-size:1rem;text-align:center}.pick-tam b{text-decoration:underline;text-underline-offset:3px}.pick-tam[hidden]{display:none}
