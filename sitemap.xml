@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/blog/</loc>
+    <lastmod>2026-12-27T14:45:20.062Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/</loc>
     <lastmod>2026-12-27T14:45:04.246Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -23,11 +28,6 @@
   <url>
     <loc>https://tioshhi.com/events/</loc>
     <lastmod>2026-12-27T14:44:35.005Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/blog/</loc>
-    <lastmod>2026-12-27T14:43:58.204Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
