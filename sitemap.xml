@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/holiday-tamales/</loc>
+    <lastmod>2026-12-27T14:47:55.102Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/hilton-head/</loc>
     <lastmod>2026-12-27T14:47:46.548Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -88,11 +93,6 @@
   <url>
     <loc>https://tioshhi.com/shop/</loc>
     <lastmod>2026-12-27T14:44:46.851Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/holiday-tamales/</loc>
-    <lastmod>2026-12-27T14:42:39.633Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
