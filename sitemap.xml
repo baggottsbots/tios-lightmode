@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tioshhi.com/blog/best-tacos-hilton-head-island/</loc>
+    <lastmod>2026-12-31T01:46:54.333Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tioshhi.com/blog/honduran-christmas-tamales-hilton-head-bluffton/</loc>
     <lastmod>2026-12-31T01:46:40.619Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -133,11 +138,6 @@
   <url>
     <loc>https://tioshhi.com/blog/best-tacos-bluffton-sc/</loc>
     <lastmod>2026-12-31T01:41:31.354Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tioshhi.com/blog/best-tacos-hilton-head-island/</loc>
-    <lastmod>2026-12-31T01:41:30.838Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
