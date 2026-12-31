@@ -759,5 +759,6 @@
 .gc-amounts li{font-family:var(--display);font-size:1.15rem;color:var(--ink);background:#FFFDF9;border:1px solid var(--line);border-radius:8px;padding:10px 18px}
 @media(min-width:900px){.gc-grid{grid-template-columns:1.1fr .9fr;gap:72px}}
 @media (min-width:1080px) and (max-width:1439px){.nav>li>a,.nav>li>button{padding:12px 6px;font-size:.86rem}}
+@media (min-width:1440px){.nav{gap:2px}.nav>li>a,.nav>li>button{padding:12px 8px;font-size:.9rem}}@media (min-width:1200px) and (max-width:1439px){.nav{gap:2px}.nav>li>a,.nav>li>button{padding:12px 6px;font-size:.86rem}}@media (min-width:1080px) and (max-width:1199px){.nav{gap:0}.nav>li>a,.nav>li>button{padding:12px 5px;font-size:.82rem}}
 
 .site-footer .credits{margin:10px 0 0;font-size:.74rem;color:var(--muted);opacity:.75}.site-footer .credits a{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.2);text-underline-offset:2px}.site-footer .credits a:hover{color:#A64B2A;opacity:1}
